@@ -13,9 +13,15 @@ class MainApp extends StatelessWidget {
       title: "App SP",
       theme: ThemeData(
         primarySwatch: Colors.blue,
-        appBarTheme: AppBarTheme(backgroundColor: Colors.blue, foregroundColor: Colors.white),
+        appBarTheme: AppBarTheme(
+          backgroundColor: Colors.blue,
+          foregroundColor: Colors.white,
+        ),
         scaffoldBackgroundColor: Colors.blue.shade50,
-        floatingActionButtonTheme: FloatingActionButtonThemeData(backgroundColor: Colors.blue, foregroundColor: Colors.white),
+        floatingActionButtonTheme: FloatingActionButtonThemeData(
+          backgroundColor: Colors.blue,
+          foregroundColor: Colors.white,
+        ),
       ),
       home: Tampilan1(),
     );
@@ -32,7 +38,13 @@ class Tampilan1 extends StatelessWidget {
       body: Center(child: Text("Selamat Datang di App SP")),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () {},
-        label: Row(children: [Text("Next"), SizedBox(width: 4), Icon(Icons.arrow_forward)]),
+        label: Row(
+          children: [
+            Text("Next"),
+            SizedBox(width: 4),
+            Icon(Icons.arrow_forward),
+          ],
+        ),
       ),
     );
   }
